@@ -1,0 +1,5 @@
+/* Gama Serif (Typeface Utama UGM [SK hlm. 31]), WOFF dari assets/fonts/gama/.
+ * Albert Sans + Open Sans (font web ugm.ac.id) dimuat dari Google Fonts lewat <link> di HTML;
+ * shortcut: host sendiri bila aplikasi tidak boleh memanggil CDN eksternal. */
+@font-face { font-family: "Gama Serif"; src: url("../fonts/Gama-Serif-Regular.woff") format("woff"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gama Serif"; src: url("../fonts/Gama-Serif-Bold.woff") format("woff"); font-weight: 700; font-style: normal; font-display: swap; }

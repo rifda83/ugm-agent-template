@@ -1,0 +1,25 @@
+/*
+Theme Name: UGM Kit
+Description: Tema klasik berciri Universitas Gadjah Mada, dibangun dari UGM Web Kit (ugm-agent-template/kit). Gaya ada di ugm/css/; file ini hanya header tema.
+Version: 1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+Text Domain: ugm-kit
+*/
+
+/* Kelas wajib tema klasik WordPress (konten lama/editor klasik). Gaya UGM ada di ugm/css/. */
+.alignleft { float: left; margin: 0.5em 1.5em 1em 0; }
+.alignright { float: right; margin: 0.5em 0 1em 1.5em; }
+.aligncenter { display: block; margin-inline: auto; }
+.wp-caption { max-width: 100%; margin-bottom: 1em; }
+.wp-caption img { display: block; }
+.wp-caption-text,
+.gallery-caption,
+.wp-element-caption { font-size: 0.875rem; color: var(--ugm-abu-tua); margin-top: 0.25em; }
+.sticky { border-left: 4px solid var(--ugm-biru); padding-left: 16px; }
+.bypostauthor { /* wajib ada menurut pedoman tema WordPress */ }
+.screen-reader-text { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+article::after { content: ""; display: table; clear: both; } /* gambar float tidak keluar dari artikel */
+@media (max-width: 767px) {
+	.alignleft, .alignright { float: none; margin-inline: auto; display: block; }
+}

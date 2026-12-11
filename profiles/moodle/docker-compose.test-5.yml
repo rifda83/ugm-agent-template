@@ -1,0 +1,17 @@
+# Uji tema UGM untuk Moodle 5.x (struktur public/): lihat README.md bagian "Uji lokal". http://localhost:8084
+services:
+  db:
+    image: postgres:17-alpine
+    environment: { POSTGRES_USER: moodle, POSTGRES_PASSWORD: moodle, POSTGRES_DB: moodle }
+  moodle:
+    image: moodlehq/moodle-php-apache:8.4
+    depends_on: [db]
+    ports: ["8084:80"]
+    environment: { APACHE_DOCUMENT_ROOT: /var/www/html/public }
+    volumes:
+      - code:/var/www/html
+      - data:/var/www/moodledata
+      - ./ugm:/var/www/html/public/theme/ugm:ro
+volumes:
+  code:
+  data:

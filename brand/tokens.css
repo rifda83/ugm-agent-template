@@ -1,0 +1,46 @@
+/*
+ * UGM brand tokens: satu-satunya sumber nilai warna dan huruf untuk proyek LAYAR (web, OJS, app, slide digital).
+ * Cetak memakai Pantone/CMYK (lihat komentar), bukan HEX di file ini.
+ * Sitasi dan alasan: docs/reconciliation-report.md §3–4 dan §8. Jangan menulis HEX di luar file ini; pakai var(--ugm-*).
+ */
+:root {
+  /* Biru antarmuka: mengikuti ugm.ac.id (keputusan 9 Des 2026; observasi/ugm-ac-id/) */
+  --ugm-biru:       #083D62; /* header, footer, judul, tautan, tombol utama */
+  --ugm-biru-gelap: #1A2C43; /* bar navigasi kedua ugm.ac.id */
+
+  /* Warna brand resmi [SK hlm. 30; Brand Standard-v.SK hlm. 28]. HEX = fill di SVG logo resmi. */
+  --ugm-biru-logo: #004D71; /* Biru UGM PANTONE P111-16C, C100 M35 Y0 K60: warna file logo, jangan diwarnai ulang */
+  --ugm-kuning:    #FFCF27; /* Kuning UGM PANTONE P7-8C, C0 M18 Y100 K0: aksen (item aktif, label, tombol sekunder) */
+  --ugm-hitam:     #373435; /* PANTONE Process Black C, K100: teks */
+
+  /* Komplementer [SK hlm. 30]. HEX = swatch brand.ugm.ac.id. */
+  --ugm-abu-tua:  #5B5858; /* PANTONE P179-13C, K82: teks sekunder */
+  --ugm-abu-muda: #FCFCFC; /* PANTONE P179-1C, K2: latar seksi */
+
+  /* Adaptasi teknis */
+  --ugm-putih: #FFFFFF;    /* latar; teks & logo di atas biru [Penggunaan dalam Latar Foto] */
+  --ugm-emas:  #C4AB61;    /* simulasi layar Gold Foil; jangan untuk teks */
+
+  /* Status form/notifikasi: adaptasi teknis, BUKAN warna brand [PERLU VALIDASI TIM BRAND UGM].
+   * Hanya untuk pesan galat/sukses, selalu disertai teks/ikon (warna bukan satu-satunya penanda). */
+  --ugm-status-galat:  #B3261E; /* 6.54 di putih, AA */
+  --ugm-status-sukses: #1E7B34; /* 5.33 di putih, AA */
+
+  /* Kontras WCAG 2.1 (dihitung): biru/putih 11.33 · putih/biru-gelap 14.14 · kuning/biru 7.66 · kuning/biru-gelap 9.57
+   *   hitam/putih 12.32 · abu-tua/putih 7.04 · biru-logo/putih 9.13 — semua AA
+   *   kuning/putih 1.48 GAGAL → kuning hanya di latar biru/hitam · emas/putih 2.25 GAGAL */
+
+  /* Tipografi web: mengikuti ugm.ac.id (keputusan 9 Des 2026) */
+  --ugm-font-teks:  "Albert Sans", "Open Sans", Arial, sans-serif;   /* teks & menu (ugm.ac.id: 400/600) */
+  --ugm-font-judul: "Open Sans", "Albert Sans", Arial, sans-serif;   /* h1–h2 (ugm.ac.id: 600) */
+  --ugm-font-brand: "Gama Serif", Georgia, "Times New Roman", serif; /* Typeface Utama UGM: wordmark, judul display [SK hlm. 31] */
+  /* Non-web (aplikasi desktop, dokumen): Gama Serif/Gama Sans; Office: Times New Roman, Calibri, Cambria, Segoe UI [SK hlm. 31] */
+
+  /* Tata letak (observasi ugm.ac.id) */
+  --ugm-lebar-konten: 1200px;
+  --ugm-tinggi-baris: 1.4;
+
+  /* Logo: adaptasi teknis [Panduan Penggunaan dan Penempatan Logo hlm. 2] */
+  --ugm-logo-simbol-min: 57px; /* simbol ≥ 15 mm ≈ 57 px @96 dpi; lebih kecil hanya "dalam kondisi tertentu" */
+  /* Protective space ≥ 1/4 tinggi logo: padding: calc(<tinggi logo> * 0.25) */
+}

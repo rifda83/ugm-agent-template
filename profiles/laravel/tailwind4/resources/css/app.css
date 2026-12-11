@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+/* Tailwind 4 + UGM: utilitas warna/huruf memakai token UGM (public/ugm/css/tokens.css, dimuat di layout).
+   `inline`: utilitas langsung memakai var(--ugm-*), bukan nilai yang diselesaikan di :root. Jangan tulis HEX di sini. */
+@theme inline {
+    --font-sans: var(--ugm-font-teks);
+    --font-heading: var(--ugm-font-judul);
+    --font-brand: var(--ugm-font-brand);
+    --color-ugm-biru: var(--ugm-biru);
+    --color-ugm-biru-gelap: var(--ugm-biru-gelap);
+    --color-ugm-kuning: var(--ugm-kuning);
+    --color-ugm-hitam: var(--ugm-hitam);
+    --color-ugm-abu-tua: var(--ugm-abu-tua);
+    --color-ugm-abu-muda: var(--ugm-abu-muda);
+    --color-ugm-putih: var(--ugm-putih);
+    --color-ugm-galat: var(--ugm-status-galat);
+    --color-ugm-sukses: var(--ugm-status-sukses);
+}

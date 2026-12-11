@@ -1,0 +1,22 @@
+# Uji lokal tema UGM di OJS 3.3 (BUKAN untuk produksi: kredensial dummy).
+# docker compose -f docker-compose.test.yml up -d   → http://localhost:8080
+services:
+  db:
+    image: mariadb:10.11
+    environment:
+      MARIADB_ROOT_PASSWORD: ojs
+      MARIADB_DATABASE: ojs
+      MARIADB_USER: ojs
+      MARIADB_PASSWORD: ojs
+  ojs:
+    image: pkpofficial/ojs:3_3_0-25
+    depends_on: [db]
+    ports: ["8080:80"]
+    environment:
+      SERVERNAME: localhost
+      OJS_DB_HOST: db
+      OJS_DB_USER: ojs
+      OJS_DB_PASSWORD: ojs
+      OJS_DB_NAME: ojs
+    volumes:
+      - ./ugmTheme:/var/www/html/plugins/themes/ugmTheme:ro

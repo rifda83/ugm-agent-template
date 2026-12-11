@@ -1,0 +1,12 @@
+# Uji tema UGM Kit: docker compose -f docker-compose.test.yml -p ugmwp up -d → http://localhost:8081
+services:
+  db:
+    image: mariadb:10.11
+    environment: { MARIADB_ROOT_PASSWORD: root, MARIADB_DATABASE: wp, MARIADB_USER: wp, MARIADB_PASSWORD: wp }
+  wordpress:
+    image: wordpress:6-php8.2-apache
+    depends_on: [db]
+    ports: ["8081:80"]
+    environment: { WORDPRESS_DB_HOST: db, WORDPRESS_DB_USER: wp, WORDPRESS_DB_PASSWORD: wp, WORDPRESS_DB_NAME: wp }
+    volumes:
+      - ./ugm-kit:/var/www/html/wp-content/themes/ugm-kit:ro

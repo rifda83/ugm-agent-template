@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Nama Aplikasi · Universitas Gadjah Mada</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600&family=Open+Sans:wght@600&display=swap">
+	<link rel="stylesheet" href="css/tokens.css">
+	<link rel="stylesheet" href="css/fonts.css">
+	<link rel="stylesheet" href="css/ugm.css">
+</head>
+<body>
+<a class="ugm-skip" href="#konten">Lompat ke konten</a>
+
+<!-- HEADER: logo UGM resmi (putih) | nama aplikasi/unit sebagai teks. Jangan ganti logo atau pakai lambang. -->
+<header class="ugm-header">
+	<div class="ugm-container ugm-header__bar">
+		<a class="ugm-header__logo" href="https://ugm.ac.id">
+			<img src="img/logo-horizontal-stackup-putih.svg" alt="Universitas Gadjah Mada" width="210" height="61">
+		</a>
+		<span class="ugm-header__divider" aria-hidden="true"></span>
+		<a class="ugm-header__title" href="./">Nama Aplikasi</a>
+		<div class="ugm-header__tools">
+			<a href="#">Bantuan</a>
+			<a href="#">Masuk</a>
+		</div>
+		<button class="ugm-nav-toggle" aria-expanded="false" aria-controls="ugm-nav">Menu</button>
+	</div>
+	<nav class="ugm-nav" id="ugm-nav" aria-label="Menu utama">
+		<div class="ugm-container">
+			<ul>
+				<li><a href="#" aria-current="page">Beranda</a></li>
+				<li><a href="#">Layanan</a>
+					<ul>
+						<li><a href="#">Layanan Akademik</a></li>
+						<li><a href="#">Layanan Kepegawaian</a></li>
+						<li><a href="#">Layanan Teknologi Informasi</a></li>
+					</ul>
+				</li>
+				<li><a href="#">Data</a></li>
+				<li><a href="#">Tentang</a></li>
+			</ul>
+		</div>
+	</nav>
+</header>
+
+<main id="konten" class="ugm-main">
+	<div class="ugm-container">
+		<nav class="ugm-breadcrumb" aria-label="Breadcrumb">
+			<ol><li><a href="#">Beranda</a></li><li aria-current="page">Contoh Komponen</li></ol>
+		</nav>
+
+		<h1>Contoh Komponen</h1>
+		<p>Halaman ini adalah titik awal dan katalog komponen. Hapus bagian yang tidak dipakai.</p>
+
+		<div class="ugm-alert"><strong>Informasi</strong> Notifikasi netral memakai biru.</div>
+		<div class="ugm-alert ugm-alert--sukses" role="status"><strong>Berhasil</strong> Data tersimpan.</div>
+		<div class="ugm-alert ugm-alert--galat" role="alert"><strong>Gagal</strong> Periksa isian yang ditandai.</div>
+
+		<h2>Tombol</h2>
+		<p>
+			<button class="ugm-btn">Simpan</button>
+			<a class="ugm-btn ugm-btn--outline" href="#">Batal</a>
+			<button class="ugm-btn" disabled>Nonaktif</button>
+		</p>
+
+		<h2>Kartu</h2>
+		<div class="ugm-grid">
+			<article class="ugm-card">
+				<span class="ugm-card__label">Layanan</span>
+				<h3>Judul Kartu</h3>
+				<p>Ringkasan singkat isi. <a href="#">Selengkapnya</a></p>
+			</article>
+			<article class="ugm-card">
+				<span class="ugm-card__label">Pengumuman</span>
+				<h3>Judul Kartu Kedua</h3>
+				<p>Kartu menyesuaikan lebar layar secara otomatis.</p>
+			</article>
+			<article class="ugm-card">
+				<span class="ugm-card__label">Data</span>
+				<h3>Judul Kartu Ketiga</h3>
+				<p>Pakai untuk daftar berita, layanan, atau dasbor.</p>
+			</article>
+		</div>
+
+		<h2>Form</h2>
+		<form>
+			<div class="ugm-field">
+				<label for="nama">Nama lengkap</label>
+				<input id="nama" name="nama" autocomplete="name">
+				<p class="ugm-field__help">Sesuai identitas resmi.</p>
+			</div>
+			<div class="ugm-field ugm-field--galat">
+				<label for="email">Email UGM</label>
+				<input id="email" name="email" type="email" value="nama@contoh" aria-invalid="true" aria-describedby="email-galat">
+				<p class="ugm-field__error" id="email-galat">Gunakan alamat @ugm.ac.id atau @mail.ugm.ac.id.</p>
+			</div>
+			<div class="ugm-field">
+				<label for="unit">Unit</label>
+				<select id="unit" name="unit"><option>Pilih unit</option><option>Fakultas …</option></select>
+			</div>
+			<div class="ugm-field">
+				<label for="pesan">Pesan</label>
+				<textarea id="pesan" name="pesan" rows="4"></textarea>
+			</div>
+			<button class="ugm-btn" type="submit">Kirim</button>
+		</form>
+
+		<h2>Tabel</h2>
+		<div class="ugm-table-wrap" tabindex="0" role="region" aria-label="Tabel contoh">
+			<table class="ugm-table">
+				<thead><tr><th scope="col">No.</th><th scope="col">Nama</th><th scope="col">Unit</th><th scope="col">Status</th></tr></thead>
+				<tbody>
+					<tr><td>1</td><td>Contoh Satu</td><td>Fakultas A</td><td>Aktif</td></tr>
+					<tr><td>2</td><td>Contoh Dua</td><td>Fakultas B</td><td>Aktif</td></tr>
+					<tr><td>3</td><td>Contoh Tiga</td><td>Direktorat C</td><td>Nonaktif</td></tr>
+				</tbody>
+			</table>
+		</div>
+	</div>
+</main>
+
+<!-- FOOTER: logo Tengah Stack-Up putih + alamat unit. Ganti alamat dengan alamat unit Anda. -->
+<footer class="ugm-footer">
+	<div class="ugm-container ugm-footer__grid">
+		<div>
+			<a class="ugm-footer__logo" href="https://ugm.ac.id">
+				<img src="img/logo-horizontal-stackup-putih.svg" alt="Universitas Gadjah Mada" width="210" height="61">
+			</a>
+			<p class="ugm-footer__unit">Nama Unit</p>
+			<address>
+				<p>Bulaksumur, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281</p>
+				<ul class="ugm-footer__kontak">
+					<li class="ugm-ikon-email"><span class="ugm-sr-only">Email:</span> <a href="mailto:nama-unit@ugm.ac.id">nama-unit@ugm.ac.id</a></li>
+					<li class="ugm-ikon-telepon"><span class="ugm-sr-only">Telepon:</span> +62 274 XXX XXX</li>
+				</ul>
+			</address>
+		</div>
+		<div>
+			<h2 class="ugm-footer__judul">Kemitraan</h2>
+			<ul>
+				<li><a href="https://alumni.ugm.ac.id/">Alumni</a></li>
+				<li><a href="https://oia.ugm.ac.id/">Hubungan Internasional</a></li>
+			</ul>
+		</div>
+		<div>
+			<h2 class="ugm-footer__judul">Tentang UGM</h2>
+			<ul>
+				<li><a href="https://ugm.ac.id/id/tentang-ugm/3689-sambutan.rektor">Sambutan Rektor</a></li>
+				<li><a href="https://ugm.ac.id/id/tentang-ugm/1356-sejarah">Sejarah</a></li>
+				<li><a href="https://ugm.ac.id/id/tentang-ugm/1359-visi.dan.misi">Visi dan Misi</a></li>
+			</ul>
+		</div>
+		<div>
+			<h2 class="ugm-footer__judul">Pendaftaran</h2>
+			<ul>
+				<li><a href="https://um.ugm.ac.id/">Penerimaan Mahasiswa</a></li>
+				<li><a href="https://ugm.ac.id/id/akademik/3619-program.internasional">Program Internasional</a></li>
+				<li><a href="https://ugm.ac.id/en/about-us/1428-campus.map">Peta Kampus</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="ugm-footer__bawah">
+		<div class="ugm-container">
+			<p>© 2026 Universitas Gadjah Mada</p>
+			<ul>
+				<li><a href="https://www.ugm.ac.id/en/policy">Kebijakan Privasi</a></li>
+				<li><a href="https://www.ugm.ac.id/en/contact">Kontak</a></li>
+			</ul>
+		</div>
+	</div>
+</footer>
+
+<script src="js/ugm.js"></script>
+</body>
+</html>

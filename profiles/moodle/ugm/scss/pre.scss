@@ -1,0 +1,8 @@
+// Bootstrap butuh warna literal (fungsi SCSS menghitung turunannya). Nilai = --ugm-biru di brand/tokens.css (dicek scripts/check_brand.py).
+$primary: #083D62;
+// Navbar cukup tinggi untuk logo 61px (simbol ≥ 57px) + ruang 15px.
+$navbar-height: 91px;
+$font-family-sans-serif: var(--ugm-font-teks);
+$headings-font-family: var(--ugm-font-judul);
+$headings-font-weight: 600;
+$navbar-dark-color: rgba(255, 255, 255, 0.9); // ikon menu/teks navbar gelap: putih 90% agar kontras

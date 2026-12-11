@@ -1,0 +1,241 @@
+/*
+ * UGM theme overrides for the OJS 3.3 Default theme. Nilai warna/huruf hanya lewat var(--ugm-*) dari tokens.css.
+ * Pola tata letak mengikuti observasi ugm.ac.id (header biru, bar menu lebih gelap, aksen kuning, footer biru).
+ */
+
+/* Huruf: keluarga font diset lewat variabel LESS parent (@font, @font-heading, @font-site-title) di UgmThemePlugin.inc.php */
+body {
+	line-height: var(--ugm-tinggi-baris);
+	color: var(--ugm-hitam);
+}
+.pkp_structure_main h1,
+.pkp_structure_main h2 {
+	font-weight: 600;
+	color: var(--ugm-biru);
+}
+
+/* Header: logo UGM | identitas jurnal */
+.pkp_structure_head {
+	background-color: var(--ugm-biru);
+	border-bottom: 0;
+}
+.ugm_site_name {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+}
+.pkp_site_name .ugm_logo {
+	display: inline-block;
+	padding: 15px; /* protective space ≥ 1/4 tinggi logo (61px → 15px) [SK hlm. 15] */
+	line-height: 0;
+}
+.pkp_site_name .ugm_logo img {
+	height: 61px; /* simbol ≈ 59px ≥ --ugm-logo-simbol-min (57px) */
+	width: auto;
+	max-width: none;
+	max-height: none;
+}
+.ugm_divider {
+	width: 1px;
+	height: 48px;
+	margin: 0 16px;
+	background: var(--ugm-putih);
+	opacity: 0.4;
+}
+.pkp_site_name .is_text {
+	font-size: 1.5rem;
+	font-weight: 400;
+	color: var(--ugm-putih);
+}
+.pkp_site_name .is_img img {
+	max-height: 61px;
+}
+
+/* Navigasi utama: bar penuh lebih gelap, item aktif/hover kuning */
+.pkp_navigation_primary_row {
+	background: var(--ugm-biru-gelap);
+	box-shadow: 0 0 0 100vmax var(--ugm-biru-gelap);
+	clip-path: inset(0 -100vmax);
+}
+.pkp_navigation_primary > li > a {
+	color: var(--ugm-putih);
+	font-weight: 600;
+}
+.pkp_navigation_primary > li > a:hover,
+.pkp_navigation_primary > li > a:focus {
+	color: var(--ugm-kuning);
+	border-color: var(--ugm-kuning);
+}
+.pkp_navigation_search_wrapper a,
+.pkp_navigation_user > li > a {
+	color: var(--ugm-putih);
+}
+
+/* Tautan dan tombol */
+.pkp_structure_main a {
+	color: var(--ugm-biru);
+}
+.cmp_button,
+.obj_galley_link {
+	border-color: var(--ugm-biru);
+	color: var(--ugm-biru);
+}
+.cmp_button:hover,
+.obj_galley_link:hover {
+	background: var(--ugm-biru);
+	color: var(--ugm-putih);
+}
+
+/* Footer: pola search.ugm.ac.id (identitas + kolom tautan + bilah bawah), latar biru. Sama dengan kit/css/ugm.css bagian Footer. */
+.pkp_structure_footer_wrapper {
+	background: var(--ugm-biru);
+	color: var(--ugm-putih);
+	font-size: 0.875rem;
+	line-height: 1.6;
+}
+.pkp_structure_footer_wrapper a {
+	color: var(--ugm-putih);
+	text-decoration: none;
+}
+.pkp_structure_footer_wrapper a:hover,
+.pkp_structure_footer_wrapper a:focus {
+	color: var(--ugm-kuning);
+	text-decoration: underline;
+}
+.pkp_structure_footer_wrapper a:focus-visible {
+	outline: 3px solid var(--ugm-kuning);
+	outline-offset: 2px;
+}
+.pkp_structure_footer_wrapper ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 9px;
+}
+.ugm_footer_grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
+	gap: 28px;
+	padding-top: 48px;
+	padding-bottom: 48px;
+	text-align: left;
+}
+.ugm_footer_grid::before,
+.ugm_footer_grid::after {
+	content: none; /* clearfix parent akan menjadi sel grid kosong */
+}
+.ugm_footer_logo {
+	display: inline-block;
+	line-height: 0;
+	margin-bottom: 16px; /* ≥ 1/4 × 61px */
+}
+.ugm_footer_logo img {
+	height: 61px;
+	width: auto;
+}
+.ugm_footer_unit {
+	font-family: var(--ugm-font-judul);
+	font-weight: 600;
+	font-size: 1rem;
+	margin: 0 0 0.35em;
+}
+.pkp_footer_content {
+	padding: 0;
+	color: rgb(255 255 255 / 0.85);
+}
+.pkp_footer_content p {
+	margin: 0 0 0.5em;
+}
+.pkp_footer_content a {
+	text-decoration: underline; /* isi footer jurnal: tautan di dalam kalimat */
+}
+.ugm_footer_judul {
+	font-family: var(--ugm-font-teks);
+	font-size: 0.75rem;
+	font-weight: 700;
+	line-height: 1.2;
+	letter-spacing: 0.13em;
+	text-transform: uppercase;
+	color: var(--ugm-kuning);
+	margin: 0 0 14px;
+	padding-bottom: 9px;
+	border-bottom: 1px solid rgb(255 255 255 / 0.2);
+}
+.ugm_footer_bawah {
+	border-top: 1px solid rgb(255 255 255 / 0.2);
+	padding: 16px 0;
+	font-size: 0.8125rem;
+}
+.ugm_footer_bawah .pkp_structure_footer {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 20px;
+	text-align: left;
+}
+.ugm_footer_bawah .pkp_structure_footer::before,
+.ugm_footer_bawah .pkp_structure_footer::after {
+	content: none;
+}
+.ugm_footer_bawah p {
+	margin: 0;
+	margin-right: auto;
+}
+.ugm_footer_bawah ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 20px;
+}
+.pkp_brand_footer {
+	padding: 0;
+}
+.pkp_brand_footer a {
+	float: none;
+	max-width: 100px;
+}
+.pkp_brand_footer img {
+	filter: brightness(0) invert(1); /* logo OJS/PKP gelap → putih agar terbaca di latar biru */
+}
+@media (max-width: 991px) {
+	.ugm_footer_grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.ugm_footer_grid > :first-child {
+		grid-column: 1 / -1;
+	}
+}
+@media (max-width: 559px) {
+	.ugm_footer_grid {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 24px;
+		padding-top: 32px;
+		padding-bottom: 32px;
+	}
+}
+
+/* Mobile & tablet: Default theme mengunci header 40px dan memosisikan nama situs absolute; biarkan tumbuh mengikuti logo */
+@media (max-width: 991px) {
+	.pkp_head_wrapper,
+	.pkp_site_name_wrapper {
+		height: auto;
+	}
+	.pkp_site_name_wrapper .pkp_site_name {
+		position: static;
+		overflow: visible;
+		padding-left: 40px; /* ruang tombol menu */
+	}
+	.pkp_site_nav_toggle {
+		top: 25px; /* tengah tinggi logo (91px) */
+	}
+}
+@media (max-width: 767px) {
+	.ugm_divider {
+		display: none;
+	}
+	.pkp_site_name .is_text {
+		flex-basis: 100%;
+		padding: 0 15px 12px;
+		font-size: 1.15rem;
+	}
+}

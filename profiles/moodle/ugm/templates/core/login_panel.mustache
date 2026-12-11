@@ -1,0 +1,20 @@
+{{!
+    Override tema UGM untuk Moodle 5.x: panel kiri halaman login berisi logo UGM, nama situs,
+    dan instruksi login dari admin (bila ada). Tidak dipakai di Moodle 4.5 (template ini belum ada di sana).
+
+    @template core/login_panel
+
+    Example context (json):
+    {
+        "leftinstructions": "<p>Gunakan akun SSO UGM.</p>"
+    }
+}}
+<div class="login-layout-left-content ugm-login-panel">
+    <img class="ugm-login-panel__logo" src="{{output.ugm_logo_tengah}}" alt="Universitas Gadjah Mada" width="155" height="160">
+    <p class="ugm-login-panel__site">{{{output.ugm_site_name}}}</p>
+    {{#leftinstructions}}
+        <div class="mx-auto text-start">
+            {{{leftinstructions}}}
+        </div>
+    {{/leftinstructions}}
+</div>

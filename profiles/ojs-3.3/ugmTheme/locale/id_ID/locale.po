@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "plugins.themes.ugmTheme.name"
+msgstr "Tema UGM"
+
+msgid "plugins.themes.ugmTheme.description"
+msgstr "Identitas visual Universitas Gadjah Mada untuk jurnal (turunan Default theme)."
+
+msgid "plugins.themes.ugmTheme.footer.kemitraan"
+msgstr "Kemitraan"
+
+msgid "plugins.themes.ugmTheme.footer.alumni"
+msgstr "Alumni"
+
+msgid "plugins.themes.ugmTheme.footer.internasional"
+msgstr "Hubungan Internasional"
+
+msgid "plugins.themes.ugmTheme.footer.tentang"
+msgstr "Tentang UGM"
+
+msgid "plugins.themes.ugmTheme.footer.sambutan"
+msgstr "Sambutan Rektor"
+
+msgid "plugins.themes.ugmTheme.footer.sejarah"
+msgstr "Sejarah"
+
+msgid "plugins.themes.ugmTheme.footer.visimisi"
+msgstr "Visi dan Misi"
+
+msgid "plugins.themes.ugmTheme.footer.pendaftaran"
+msgstr "Pendaftaran"
+
+msgid "plugins.themes.ugmTheme.footer.penerimaan"
+msgstr "Penerimaan Mahasiswa"
+
+msgid "plugins.themes.ugmTheme.footer.programInternasional"
+msgstr "Program Internasional"
+
+msgid "plugins.themes.ugmTheme.footer.peta"
+msgstr "Peta Kampus"
+
+msgid "plugins.themes.ugmTheme.footer.privasi"
+msgstr "Kebijakan Privasi"
+
+msgid "plugins.themes.ugmTheme.footer.kontak"
+msgstr "Kontak"

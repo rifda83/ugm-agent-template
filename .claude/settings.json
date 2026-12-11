@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/check_brand.py)",
+      "Bash(python scripts/build_manifest.py)",
+      "Bash(py -3 scripts/check_brand.py)",
+      "Bash(py -3 scripts/build_manifest.py)",
+      "Bash(py -3 scripts/sync_kit.py)",
+      "Bash(python scripts/sync_kit.py)"
+    ],
+    "deny": [
+      "Edit(assets/**)",
+      "Write(assets/**)",
+      "Edit(brand/tokens.css)",
+      "Write(brand/tokens.css)"
+    ]
+  }
+}
